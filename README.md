@@ -16,5 +16,4 @@ An interactive operations performance dashboard developed using Microsoft Excel 
 - Data analysis and visualisation
 
 ## Project File
-Download the Excel workbook:
-`Operations_Performance_Analysis_Excel.xlsx`
+[Download the Excel Workbook](./Operations_Performance_Analysis_Excel.xlsx)
