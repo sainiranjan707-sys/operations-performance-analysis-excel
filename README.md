@@ -22,23 +22,17 @@ The project uses Excel formulas, PivotTables, PivotCharts and an interactive das
 
 ## Tools & Skills
 
-Microsoft Excel
+## Tools & Skills
 
-XLOOKUP
-
-SUMIFS and AVERAGEIFS
-
-SUMIF and AVERAGEIF
-
-IF, MAX and MIN
-
-PivotTables and PivotCharts
-
-Data Validation and Conditional Formatting
-
-Excel Charts and Dashboard Creation
-
-Data Analysis and Performance Reporting
+- Microsoft Excel
+- XLOOKUP
+- SUMIFS and AVERAGEIFS
+- SUMIF and AVERAGEIF
+- IF, MAX and MIN
+- PivotTables and PivotCharts
+- Data Validation and Conditional Formatting
+- Excel Charts and Dashboard Creation
+- Data Analysis and Performance Reporting
 
 ## Workbook Structure
 
