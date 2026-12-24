@@ -20,7 +20,6 @@ The project uses Excel formulas, PivotTables, PivotCharts and an interactive das
 - **Monthly Sales Analysis:** PivotTable comparing monthly sales across departments.
 - **Monthly Sales PivotChart:** Clustered column chart visualising monthly sales performance by department.
 
-## Tools & Skills
 
 ## Tools & Skills
 
